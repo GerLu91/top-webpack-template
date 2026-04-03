@@ -1,0 +1,27 @@
+# Abhängigkeiten (Riesiger Ordner, wird per npm install neu erstellt)
+node_modules/
+
+# Produktions-Ordner (Wird bei npm run build automatisch erstellt)
+dist/
+
+# Betriebssystem-spezifische Dateien
+.DS_Store
+Thumbs.db
+
+# IDE / Editor Einstellungen (Optional, aber empfohlen)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test-Abdeckung (Falls du später Coverage-Reports mit Jest erstellst)
+coverage/
+
+# Temporäre Dateien
+.cache/
+.tmp/
